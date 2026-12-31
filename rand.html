@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAND case study | Nupur Nanda</title>
+<meta name="description" content="Case study: customer discovery, product launches and formalizing a product team at RAND.">
+<meta property="og:title" content="RAND case study | Nupur Nanda">
+<meta property="og:description" content="Case study: customer discovery, product launches and formalizing a product team at RAND.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Nupur Nanda</a>
+    <nav class="nav" aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="about.html">About</a><a href="resume.html">Resume</a></nav>
+  </div>
+</header>
+<main>
+<section class="cs-hero"><div class="read" style="max-width:var(--max)">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">RAND</span></nav>
+<p class="eyebrow">Case study</p><h1>Launching and relaunching RAND Hospital Data</h1><p class="lede">A subscription data product that turns raw CMS hospital cost reports into curated, customizable panel datasets of key hospital financial data.</p>
+<dl class="meta"><div><dt>Role</dt><dd>UX research and marketing (launch); product manager (relaunch)</dd></div><div><dt>Company</dt><dd>RAND Corporation</dd></div><div><dt>Years</dt><dd>2019&ndash;2020 &middot; 2024&ndash;2025</dd></div><div><dt>Focus</dt><dd>Customer discovery, go-to-market, product launch</dd></div></dl></div></section>
+<div class="read cs-body">
+<div class="glance">
+<p class="eyebrow" style="margin-bottom:10px">At a glance</p>
+<dl><div><dt>Problem</dt><dd>The Centers for Medicare &amp; Medicaid Services (CMS) collects some of the most comprehensive data on U.S. hospital finances, but the raw data is convoluted and difficult for most users to navigate.</dd></div><div><dt>Approach</dt><dd>Launch: 15 user interviews that shaped the product flow and go-to-market, plus educational videos and roadshow materials. Relaunch: managed every deliverable for a new website, including feature upgrades, then coordinated the launch.</dd></div><div><dt>Outcome</dt><dd>164 subscribers in the first year after the initial launch. The relaunch delivered a redesigned website, a modernized data pipeline, self-serve cancellation, and easier dataset customization.</dd></div></dl>
+</div>
+
+<div class="stats">
+<div class="stat"><b>15</b><span>user interviews before the original launch</span></div>
+<div class="stat"><b>164</b><span>subscribers in the first year</span></div>
+</div>
+
+<h2>The product</h2>
+<p>RAND Hospital Data draws on CMS&rsquo;s Healthcare Cost Report Information System (HCRIS), which holds cost reports from every type of CMS-certified facility. RHD focuses on hospitals, selecting about 1,500 of the most commonly needed fields and adding derived metrics developed by RAND researchers. It also cleans data outliers and inconsistencies across hospitals. Subscribers can customize their downloads by release date, standardized time period, outlier correction, geographic level, and export file format (CSV, Stata .dta, or SAS .sas7bdat).</p>
+
+<h2>Phase 1: the original launch</h2>
+<p class="eyebrow" style="margin-top:-4px">Research Analyst (2019&ndash;2020)</p>
+<ul>
+<li><strong>Customer discovery.</strong> Led 15 interviews with potential users and gathered requirements that shaped the product specifications and go-to-market strategy.</li>
+<li><strong>Product flow.</strong> Consulted on the website&rsquo;s flow, grounded in what those interviews revealed about how people would find and use the data.</li>
+<li><strong>Marketing.</strong> Created educational videos and documentation for product roadshows, helping prospective subscribers understand the data and how to use it.</li>
+</ul>
+<div class="callout"><p><strong>Result:</strong> 164 subscribers within the first year.</p></div>
+
+<h2>Phase 2: the relaunch</h2>
+<p class="eyebrow" style="margin-top:-4px">Associate Product Manager (2024&ndash;2025)</p>
+<p>The product continued to operate successfully but was due for an upgrade. The RAND Hospital Data relaunch brought three changes:</p>
+<ul>
+<li><strong>A redesigned website,</strong> launched in August 2025, for a cleaner, more modern experience.</li>
+<li><strong>A modernized data pipeline,</strong> migrating from SAS Analytics to Databricks.</li>
+<li><strong>Feature upgrades,</strong> including self-serve cancellation (previously handled only by email) and easier customization of datasets.</li>
+</ul>
+<p>As product manager for the relaunch, responsibilities included managing deliverables across the team, editing website content, providing UX/UI feedback on the new design, and coordinating launch communication with users and stakeholders. Also co-authored the product requirements document guiding the product&rsquo;s next phase of development.</p>
+
+<h2>Reflection</h2>
+<ul>
+<li><strong>Launching and relaunching require different considerations.</strong> The first is about discovering what users need; the second is about modernizing without disrupting the current user experience.</li>
+<li><strong>Existing users shape the relaunch roadmap.</strong> Pain points like email-only cancellation pointed directly to the upgrades that mattered most.</li>
+</ul>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Let&rsquo;s talk &mdash; I&rsquo;m always happy to connect.</p>
+    <div class="links">
+      <a href="mailto:nupurn7@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/nupurnanda2022/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="resume.html">Resume</a>
+    </div>
+  </div>
+</footer>
+<script>
+  const h = document.querySelector('.site-header');
+  const f = () => h.classList.toggle('scrolled', window.scrollY > 8);
+  addEventListener('scroll', f, { passive: true }); f();
+</script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI tool at Fox Sports | Nupur Nanda</title>
+<meta name="description" content="Case study: launching an LLM-powered tool for the Fox Sports in-game graphics team.">
+<meta property="og:title" content="AI tool at Fox Sports | Nupur Nanda">
+<meta property="og:description" content="Case study: launching an LLM-powered tool for the Fox Sports in-game graphics team.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Nupur Nanda</a>
+    <nav class="nav" aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="about.html">About</a><a href="resume.html">Resume</a></nav>
+  </div>
+</header>
+<main>
+<section class="cs-hero"><div class="read" style="max-width:var(--max)">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Fox Sports</span></nav>
+<p class="eyebrow">Case study</p><h1>An AI tool for the in-game graphics team</h1><p class="lede">An LLM-powered dashboard that turns free-text graphics requests into structured deliverables.</p>
+<dl class="meta"><div><dt>Role</dt><dd>Product lead</dd></div><div><dt>Company</dt><dd>Fox Sports</dd></div><div><dt>Year</dt><dd>2026</dd></div><div><dt>Focus</dt><dd>AI product, workflow automation, launch</dd></div></dl></div></section>
+<div class="read cs-body">
+<div class="glance">
+<p class="eyebrow" style="margin-bottom:10px">At a glance</p>
+<dl><div><dt>Problem</dt><dd>Graphics requests for live broadcasts were submitted in Salesforce as free text, and each one had to be manually parsed into digestible graphics components (e.g., games, teams, logos, images, fonts).</dd></div><div><dt>Approach</dt><dd>Each request submitted by the creative team in Salesforce is sent to OpenAI, which parses it into structured categories displayed on a Replit dashboard. From the dashboard, users can edit and customize the details, then download them or send them to connected applications to build the graphics.</dd></div><div><dt>Outcome</dt><dd>Several hours of manual parsing and data entry saved each week, with the tool integrated with Salesforce and Adobe After Effects.</dd></div></dl>
+</div>
+
+<h2>The problem</h2>
+<p>Fox Sports&rsquo; in-game graphics team produces the on-screen graphics for live broadcasts. Requests for those graphics were submitted by the creative team in Salesforce, with the instructions written in a free-text field. Each request had to be read and parsed by hand to feed appropriate fields in various graphics tools. This meant slow, repetitive work for the graphics team under tight broadcast deadlines.</p>
+
+<h2>Approach</h2>
+<ul>
+<li><strong>Mapped the workflow.</strong> Worked with the graphics team to understand how requests came in, what information was extracted, how it was turned into graphics, and where time was lost.</li>
+<li><strong>Designed the pipeline.</strong> Defined the end-to-end flow: Salesforce (request submission) &rarr; OpenAI (parsing) &rarr; Replit dashboard (review and editing) &rarr; Adobe After Effects (graphics production).</li>
+<li><strong>Defined LLM extracts.</strong> Collaborated with the graphics team and AI engineer to define the data categories for parsed extracts and establish a standardized OpenAI prompt, ensuring consistent results from submitted graphics requests.</li>
+<li><strong>Built the dashboard in Replit.</strong> Created the dashboard where users review the parsed details next to the original request text, then edit and customize them before downloading them as a CSV or sending them to connected applications.</li>
+<li><strong>Launched it.</strong> Took the tool from concept to a published dashboard used by the in-game graphics team.</li>
+</ul>
+
+<h2>Outcome</h2>
+<ul>
+<li>Saved several hours of manual parsing and data entry each week</li>
+<li>Integrated with Salesforce and Adobe After Effects</li>
+<li>Built-in human review, with low-confidence results flagged before deliverables are sent</li>
+</ul>
+
+<h2>Reflection</h2>
+<ul><li><strong>Human review is part of the product.</strong> Even with AI tools, subject-matter expertise remains essential for high-stakes work, so designing the review step mattered as much as the model itself.</li></ul>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Let&rsquo;s talk &mdash; I&rsquo;m always happy to connect.</p>
+    <div class="links">
+      <a href="mailto:nupurn7@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/nupurnanda2022/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="resume.html">Resume</a>
+    </div>
+  </div>
+</footer>
+<script>
+  const h = document.querySelector('.site-header');
+  const f = () => h.classList.toggle('scrolled', window.scrollY > 8);
+  addEventListener('scroll', f, { passive: true }); f();
+</script>
+</body>
+</html>
